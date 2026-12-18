@@ -1,0 +1,7 @@
+# full tier = lite + pretrained backbones (CPU is fine; a GPU only speeds up probe training)
+-r requirements.txt
+torch==2.6.0
+transformers==4.49.0
+sentencepiece==0.2.0
+# NOTE: these two pins were not exercised in the build environment (no network access to model hubs);
+# if pip cannot resolve them on your Python version, use the latest torch/transformers and record the versions in results/.

@@ -1,0 +1,16 @@
+[project]
+name = "verifuse"
+version = "0.1.0"
+description = "Explainable multimodal misinformation and deepfake detection"
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 150
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B"]
+ignore = ["E731", "B023"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
